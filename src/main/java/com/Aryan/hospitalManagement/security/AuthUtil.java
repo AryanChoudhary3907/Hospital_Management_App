@@ -18,7 +18,7 @@ import java.util.Date;
 @Slf4j
 public class AuthUtil {
 
-    @Value("${jwt.secretKey}")
+    @Value("${JWT_SECRET}")
     private String jwtSecretKey;
 
     private SecretKey getSecretKey() {

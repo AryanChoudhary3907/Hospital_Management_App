@@ -19,6 +19,13 @@ target/
 *.iml
 *.ipr
 
+# =========================
+# Environment variable file
+# =========================
+.env
+application.yml
+
+
 ### NetBeans ###
 /nbproject/private/
 /nbbuild/
